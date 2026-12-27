@@ -1,7 +1,7 @@
  DCIT 201 - Question 1: Encapsulation (Mobile Money Wallet)
 
 Name: Henry Ofosuhene 22490019  
-Link: https://github.com/ofosuhenehenry8-ai/DCIT---201-Assignments
+Link: https://github.com/ofosuhenehenry8-ai/dcit201-assignment1-java-22490019
 
  Files
 
