@@ -1,7 +1,7 @@
  DCIT 201 - QUESTION 4: ABSTRACTION (STUDENT NOTIFICATION SERVICE)
 
 Name: Henry Ofosuhene 22490019  
-Link: https://github.com/ofosuhenehenry8-ai/DCIT---201-Assignments
+Link: https://github.com/ofosuhenehenry8-ai/dcit201-assignment1-java-22490019
 
 Files
 
